@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" height="320">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16"/>
+      <stop offset="50%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f43f5e"/>
+      <stop offset="50%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)"/>
+
+  <!-- Animated Ambient Orbs (Background Layer) -->
+  <circle cx="220" cy="160" r="180" fill="url(#glow1)">
+    <animate attributeName="cx" values="220;280;220" dur="8s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="160;130;160" dur="8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="980" cy="170" r="200" fill="url(#glow2)">
+    <animate attributeName="cx" values="980;920;980" dur="10s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="170;200;170" dur="10s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Animated Filmstrip Sprockets (Top & Bottom Borders) -->
+  <g fill="#ffffff" fill-opacity="0.08">
+    <rect x="40" y="16" width="24" height="12" rx="3"/>
+    <rect x="90" y="16" width="24" height="12" rx="3"/>
+    <rect x="140" y="16" width="24" height="12" rx="3"/>
+    <rect x="190" y="16" width="24" height="12" rx="3"/>
+    <rect x="240" y="16" width="24" height="12" rx="3"/>
+    <rect x="290" y="16" width="24" height="12" rx="3"/>
+    <rect x="340" y="16" width="24" height="12" rx="3"/>
+    <rect x="390" y="16" width="24" height="12" rx="3"/>
+    <rect x="440" y="16" width="24" height="12" rx="3"/>
+    <rect x="490" y="16" width="24" height="12" rx="3"/>
+    <rect x="540" y="16" width="24" height="12" rx="3"/>
+    <rect x="590" y="16" width="24" height="12" rx="3"/>
+    <rect x="640" y="16" width="24" height="12" rx="3"/>
+    <rect x="690" y="16" width="24" height="12" rx="3"/>
+    <rect x="740" y="16" width="24" height="12" rx="3"/>
+    <rect x="790" y="16" width="24" height="12" rx="3"/>
+    <rect x="840" y="16" width="24" height="12" rx="3"/>
+    <rect x="890" y="16" width="24" height="12" rx="3"/>
+    <rect x="940" y="16" width="24" height="12" rx="3"/>
+    <rect x="990" y="16" width="24" height="12" rx="3"/>
+    <rect x="1040" y="16" width="24" height="12" rx="3"/>
+    <rect x="1090" y="16" width="24" height="12" rx="3"/>
+    <rect x="1140" y="16" width="24" height="12" rx="3"/>
+    <animateTransform attributeName="transform" type="translate" values="0,0;-50,0;0,0" dur="12s" repeatCount="indefinite"/>
+  </g>
+
+  <g fill="#ffffff" fill-opacity="0.08">
+    <rect x="40" y="292" width="24" height="12" rx="3"/>
+    <rect x="90" y="292" width="24" height="12" rx="3"/>
+    <rect x="140" y="292" width="24" height="12" rx="3"/>
+    <rect x="190" y="292" width="24" height="12" rx="3"/>
+    <rect x="240" y="292" width="24" height="12" rx="3"/>
+    <rect x="290" y="292" width="24" height="12" rx="3"/>
+    <rect x="340" y="292" width="24" height="12" rx="3"/>
+    <rect x="390" y="292" width="24" height="12" rx="3"/>
+    <rect x="440" y="292" width="24" height="12" rx="3"/>
+    <rect x="490" y="292" width="24" height="12" rx="3"/>
+    <rect x="540" y="292" width="24" height="12" rx="3"/>
+    <rect x="590" y="292" width="24" height="12" rx="3"/>
+    <rect x="640" y="292" width="24" height="12" rx="3"/>
+    <rect x="690" y="292" width="24" height="12" rx="3"/>
+    <rect x="740" y="292" width="24" height="12" rx="3"/>
+    <rect x="790" y="292" width="24" height="12" rx="3"/>
+    <rect x="840" y="292" width="24" height="12" rx="3"/>
+    <rect x="890" y="292" width="24" height="12" rx="3"/>
+    <rect x="940" y="292" width="24" height="12" rx="3"/>
+    <rect x="990" y="292" width="24" height="12" rx="3"/>
+    <rect x="1040" y="292" width="24" height="12" rx="3"/>
+    <rect x="1090" y="292" width="24" height="12" rx="3"/>
+    <rect x="1140" y="292" width="24" height="12" rx="3"/>
+    <animateTransform attributeName="transform" type="translate" values="-50,0;0,0;-50,0" dur="12s" repeatCount="indefinite"/>
+  </g>
+
+  <!-- Subtle Animated Accent Line -->
+  <rect x="420" y="238" width="360" height="4" rx="2" fill="url(#accentGrad)">
+    <animate attributeName="width" values="280;420;280" dur="5s" repeatCount="indefinite"/>
+    <animate attributeName="x" values="460;390;460" dur="5s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Foreground Title & Subtitle (Always on Top) -->
+  <text x="600" y="135" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="42" font-weight="800" fill="#ffffff" letter-spacing="-0.5">
+    Awesome AI Filmmaking &amp; Creative Video
+  </text>
+  <text x="600" y="182" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#cbd5e1">
+    Open-Weights Video Models, Node Studios, Motion Control, Lip-Sync &amp; SaaS Platforms
+  </text>
+  <text x="600" y="218" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#38bdf8" letter-spacing="2">
+    TEXT-TO-VIDEO  •  IMAGE-TO-VIDEO  •  STYLE TRANSFER  •  VFX
+  </text>
+</svg>
